@@ -1,0 +1,5 @@
+# Your saved meetings are left out if you save this project with git.
+/decisions/
+
+.DS_Store
+.claude/settings.local.json
